@@ -1,7 +1,7 @@
 ---
 title: "About The Infinity Machine"
 date: 2026-07-20
-description: "What I liked about the recent book about Demis Hassabi"
+description: "What I liked about the recent book about Demis Hassabis"
 ---
 
 Growing up in Paris, I thought I knew what a vibrant, cosmopolitan city was. Then I started spending a lot of time in London in the early 2010s and had to admit that this was Europe's real cosmopolitan heart.

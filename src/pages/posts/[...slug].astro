@@ -20,7 +20,11 @@ const dateFmt = new Intl.DateTimeFormat("en-US", {
 });
 ---
 
-<BaseLayout title={post.data.title} description={post.data.description}>
+<BaseLayout
+  title={post.data.title}
+  description={post.data.description}
+  published={post.data.date}
+>
   <article>
     <header>
       <h1>{post.data.title}</h1>

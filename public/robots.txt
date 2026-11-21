@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jeremie-kerouanton.com/sitemap-index.xml
