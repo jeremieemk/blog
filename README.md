@@ -1,4 +1,4 @@
-# Jeremai
+# Jérémie K
 
 My personal blog. Built with [Astro](https://astro.build). Dark theme, styled after [blog.jim-nielsen.com](https://blog.jim-nielsen.com/).
 

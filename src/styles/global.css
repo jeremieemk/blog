@@ -54,6 +54,7 @@ html {
     sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   font-size: 1.125rem;
   line-height: 1.5;
+  min-height: 100%;
   background: var(--c-bg);
   color: var(--c-text);
   padding-bottom: 15vh;
@@ -199,15 +200,32 @@ pre {
   padding-bottom: var(--s-24);
 }
 
-.navv a:first-child {
+.navv .brand a:first-child {
   color: var(--c-text);
   font-weight: 900;
   letter-spacing: -0.02rem;
   font-size: 1.5rem;
+  line-height: 1.1;
 }
 
-.navv a:first-child:hover {
+.navv .brand a:first-child:hover {
   color: var(--c-theme);
+}
+
+.navv .social {
+  display: inline-flex;
+  margin-top: var(--s-8);
+  color: var(--c-text-light);
+}
+
+.navv .social:hover {
+  color: var(--c-theme);
+}
+
+.navv .tagline {
+  margin: 0;
+  color: var(--c-text-light);
+  font-size: 0.88888rem;
 }
 
 /* =============================================================================
