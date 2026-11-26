@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import { SITE } from "../site";
+import Analytics from "@vercel/analytics/astro";
 
 interface Props {
   title?: string;
@@ -77,6 +78,7 @@ const jsonLd = published
     <meta name="twitter:card" content="summary" />
 
     <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <Analytics />
   </head>
   <body>
     <nav class="wrapper navv">
