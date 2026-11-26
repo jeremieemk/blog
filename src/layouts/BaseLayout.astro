@@ -105,7 +105,19 @@ const jsonLd = published
             title="iZem, my music"
           >
             <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-              <path d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2H5v-1a7 7 0 0 1 14 0v1h-1a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z" />
+              <!-- same rounded square as the LinkedIn logo, headphones cut out -->
+              <mask id="izem-headphones">
+                <rect width="24" height="24" fill="#fff" />
+                <path
+                  transform="translate(3 3) scale(0.75)"
+                  fill="#000"
+                  d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2v-1a6 6 0 0 1 12 0v1a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z"
+                />
+              </mask>
+              <path
+                mask="url(#izem-headphones)"
+                d="M22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"
+              />
             </svg>
           </a>
         </div>
