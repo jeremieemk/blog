@@ -2,6 +2,7 @@
 title: "Adventures in music, radio and software"
 date: 2026-10-30
 description: "From FM radio at 14 to internet radio, music production and software: how radio has connected my life in music and tech."
+pinned: true
 ---
 
 FM radio is what got me into technology. As a teenager, the radio was my window on the world, food for my curiosity and my link to the local music community. I wasn't a computer nerd, and I hardly ever played video games. I was into street culture, hip hop and skateboarding, collecting soul records while other kids were playing Zelda.

@@ -7,9 +7,11 @@ interface Props {
   description?: string;
   // Set on post pages: switches Open Graph and JSON-LD to an article.
   published?: Date;
+  // Extra class on <main>, e.g. "home" to centre the posts list.
+  mainClass?: string;
 }
 
-const { title, description = SITE.description, published } = Astro.props;
+const { title, description = SITE.description, published, mainClass } = Astro.props;
 const siteName = SITE.shortName;
 const tagline = SITE.tagline;
 const pageTitle = title
@@ -92,7 +94,7 @@ const jsonLd = published
         </a>
       </div>
     </nav>
-    <main class="wrapper">
+    <main class:list={["wrapper", mainClass]}>
       <slot />
     </main>
   </body>

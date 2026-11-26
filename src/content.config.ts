@@ -9,6 +9,8 @@ const posts = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     description: z.string().optional(),
+    // Shown above the list on the home page.
+    pinned: z.boolean().optional(),
   }),
 });
 

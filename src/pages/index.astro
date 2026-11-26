@@ -6,6 +6,9 @@ const posts = (await getCollection("posts")).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
 
+const pinned = posts.find((post) => post.data.pinned);
+const rest = posts.filter((post) => post !== pinned);
+
 const dateFmt = new Intl.DateTimeFormat("en-US", {
   year: "numeric",
   month: "short",
@@ -13,10 +16,21 @@ const dateFmt = new Intl.DateTimeFormat("en-US", {
 });
 ---
 
-<BaseLayout>
+<BaseLayout mainClass="home">
+  {
+    pinned && (
+      <a class="pinned" href={`/posts/${pinned.id}/`}>
+        <span class="pinned-label">Start here</span>
+        <span class="pinned-title">{pinned.data.title}</span>
+        {pinned.data.description && (
+          <span class="pinned-description">{pinned.data.description}</span>
+        )}
+      </a>
+    )
+  }
   <ul class="posts-list">
     {
-      posts.map((post) => (
+      rest.map((post) => (
         <li>
           <a href={`/posts/${post.id}/`}>
             <span>{post.data.title}</span>

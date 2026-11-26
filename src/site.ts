@@ -2,7 +2,7 @@
 export const SITE = {
   shortName: "Jérémie K",
   fullName: "Jérémie Kerouanton",
-  tagline: "learning by building",
+  tagline: "listening, learning, building",
   description:
     "Jérémie Kerouanton's blog: how I learn and what I build, from AI agents and software to radio and music production.",
   jobTitle: "Software engineer and music producer",
