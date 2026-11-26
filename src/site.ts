@@ -19,4 +19,5 @@ export const SITE = {
     "https://www.izem.me",
   ],
   linkedin: "https://www.linkedin.com/in/jeremiekerouanton/",
+  izem: "https://www.izem.me",
 };

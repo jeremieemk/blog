@@ -5,10 +5,11 @@
 :root {
   color-scheme: dark;
 
-  /* Accent hue (red), from the reference's dark palette */
-  --c-theme-h: 3;
-  --c-theme-s: 100%;
-  --c-theme-l: 69%;
+  /* Accent: the sand of izem.me cards (#EFD3A2), a bit deeper so it
+     stands apart from the white text on black */
+  --c-theme-h: 38;
+  --c-theme-s: 78%;
+  --c-theme-l: 71%;
   --c-theme: hsl(var(--c-theme-h) var(--c-theme-s) var(--c-theme-l));
 
   /* Surfaces & text */
@@ -212,7 +213,7 @@ pre {
   padding-bottom: var(--s-24);
 }
 
-.navv .brand a:first-child {
+.navv .brand > a:first-child {
   color: var(--c-text);
   font-weight: 900;
   letter-spacing: -0.02rem;
@@ -220,13 +221,18 @@ pre {
   line-height: 1.1;
 }
 
-.navv .brand a:first-child:hover {
+.navv .brand > a:first-child:hover {
   color: var(--c-theme);
+}
+
+.navv .socials {
+  display: flex;
+  gap: var(--s-12);
+  margin-top: var(--s-8);
 }
 
 .navv .social {
   display: inline-flex;
-  margin-top: var(--s-8);
   color: var(--c-theme);
 }
 
@@ -255,40 +261,42 @@ main.home {
 .pinned {
   display: flex;
   flex-direction: column;
-  gap: var(--s-4);
-  padding: var(--s-16) var(--s-24);
-  border-left: 3px solid var(--c-theme);
-  border-radius: 0 var(--border-radius) var(--border-radius) 0;
-  background: var(--c-bg-opaque);
-  color: var(--c-text);
+  gap: 2px;
+  padding: var(--s-12) var(--s-16);
+  background: var(--c-theme);
+  color: #000;
+  border-radius: var(--border-radius);
+  /* hard offset shadow, as on izem.me cards */
+  box-shadow: 0 6px 0 hsl(var(--c-theme-h) var(--c-theme-s) 45%);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 
 .pinned:hover {
   text-decoration: none;
   filter: none;
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 hsl(var(--c-theme-h) var(--c-theme-s) 45%);
+}
+
+.pinned:active {
+  filter: none;
 }
 
 .pinned-label {
-  color: var(--c-theme);
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08rem;
+  font-size: 0.8rem;
+  opacity: 0.65;
 }
 
 .pinned-title {
-  font-size: 1.25rem;
-  font-weight: 700;
-  line-height: 1.25;
-}
-
-.pinned:hover .pinned-title {
-  color: var(--c-theme);
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02rem;
+  line-height: 1.2;
 }
 
 .pinned-description {
-  color: var(--c-text-light);
   font-size: 0.88888rem;
+  opacity: 0.8;
 }
 
 .posts-list {
