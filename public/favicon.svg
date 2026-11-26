@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="hsl(3 20% 2%)" />
+  <rect width="32" height="32" rx="6" fill="hsl(38 78% 71%)" />
   <text x="16" y="23" font-family="system-ui, sans-serif" font-size="20"
-    font-weight="900" text-anchor="middle" fill="hsl(3 100% 69%)">J</text>
+    font-weight="900" text-anchor="middle" fill="#000">J</text>
 </svg>
